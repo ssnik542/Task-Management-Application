@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useTasks } from './hooks/useTasks';
 import type { Task } from './types/Task';
 import TaskList from './components/TaskList';
-import TaskForm from './components/Taskform';
+import TaskForm from './components/TaskForm';
 
 type AppView = 'LIST' | 'ADD' | 'EDIT';
 
